@@ -12,8 +12,8 @@ Working:
 Layout/Mutability:
 <h1 align="center"><img src="Images/elf_mutable.png"></h1>
 
-- [No Print/](No Print/) - Same as above without the need for printing. 45 Bytes is the smallest, equalling [Brian Raiter's record](https://www.muppetlabs.com/~breadbox/software/tiny/teensy.html) which I discovered later. But my executable code is smaller and simpler.
+- [No Print/](No%20Print/) - Same as above without the need for printing. 45 Bytes is the smallest, equalling [Brian Raiter's record](https://www.muppetlabs.com/~breadbox/software/tiny/teensy.html) which I discovered later. But my executable code is smaller and simpler.
 
-- [Incorrect Exit/](Incorrect Exit/) - Executables that couldn't make it due to not being able to exit with the correct exit code.
+- [Incorrect Exit/](Incorrect%20Exit/) - Executables that couldn't make it due to not being able to exit with the correct exit code.
 
 - [elf64/](elf/) - A very lazy attempt to make the smallest ELF64 executable. Didn't interest me much so dropped later.
